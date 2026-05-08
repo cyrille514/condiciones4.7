@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+  </script>
+
+  <style type="text/tailwindcss">
+    @import "tailwindcss"; 
+
+ @layer base {
+    
+      button {
+        @apply rounded-md bg-slate-200 border-1 border-green-400  px-4 py-1 my-5 mx-5 text-sm cursor-pointer disabled:opacity-50
+      }
+
+    }
+    
+  </style>
+
+    <title>Multiplos</title>
+    
+</head>
+<body class="  flex items-center justify-center min-h-screen">
+<div class="border bg-blue-100 rounded-lg max-w-md w-full text-center justify-center ">  
+    <h2><strong>Multiplos!</strong></h2>
+    <br>
+    <p>  
+    <label for="dividendo">Dividendo:</label>
+    <input class="border-2"  type="number" id="dividendo" placeholder="Ej: 100">
+    </p>
+    <br><br>
+    <p> 
+    <label for="divisor">Divisor (entre 2 y 7):</label>
+    <input class="border-2" type="number" id="divisor" placeholder="Ej: 2">
+    </p>
+    
+    <button type="button"  onclick="calcular()">Calcular</button>
+
+    <p id="resultado"></p>
+    </div>
+    <script src="./js/app.js"></script>
+    
+</body>
+</html>
